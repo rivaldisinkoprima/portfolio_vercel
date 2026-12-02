@@ -114,7 +114,7 @@ export function Contact({ serverCertificates }: ContactProps) {
                 </a>
               </Button>
               <Button variant="outline" size="icon" asChild>
-                <a href="https://wa.me/62895616181056" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/6289516181056" target="_blank" rel="noopener noreferrer">
                   <Phone className="w-5 h-5" />
                 </a>
               </Button>

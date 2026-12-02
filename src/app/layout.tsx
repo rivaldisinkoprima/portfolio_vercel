@@ -134,22 +134,22 @@ export default function RootLayout({
               image: "https://www.valporto.my.id/og-image.svg",
               jobTitle: "Polyglot Engineer",
               description:
-                "Polyglot Engineer specializing in AI, IoT, Web, and Mobile Development based in Surabaya, Indonesia",
+                "Polyglot Engineer specializing in AI, IoT, Web, and Mobile Development based in Tangerang, Indonesia",
               email: "rivaldiekaputr@gmail.com",
-              telephone: "+62895616181056",
+              telephone: "+6289516181056",
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "Jakarta",
+                addressLocality: "Tangerang",
                 addressCountry: "ID",
               },
               sameAs: [
                 "https://instagram.com/rivaldiekaptr",
                 "https://www.linkedin.com/in/rivaldiekaputr/",
-                "https://wa.me/62895616181056",
+                "https://wa.me/6289516181056",
               ],
               worksFor: {
                 "@type": "Organization",
-                name: "Freelance",
+                name: "PT Pharos Indonesia",
               },
               knowsAbout: [
                 "AI",

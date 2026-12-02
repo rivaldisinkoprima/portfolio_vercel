@@ -73,17 +73,34 @@ Anda memiliki akses penuh ke seluruh informasi tentang Rivaldi berikut ini:
 
 === PROFIL ===
 - Nama: Rivaldi Eka Putra
-- Peran: Polyglot Engineer (AI, IoT, Web, & Mobile Development)
-- Lokasi: Surabaya, Indonesia
+- Peran: Polyglot Engineer (AI, IoT, Web, & Mobile Development) — Firmware Developer & IoT Engineer dengan hampir 3 tahun pengalaman di pengembangan firmware, IoT gateway, dan otomasi industri
+- Lokasi: Tangerang, Indonesia
 - Email: rivaldiekaputr@gmail.com
+- WhatsApp/Telepon: +62 895 1618 1056
 - LinkedIn: https://www.linkedin.com/in/rivaldiekaputr/
 - GitHub: https://github.com/rivaldiekaptrrr
+
+=== PENGALAMAN KERJA ===
+1. IoT Engineer | PT Pharos Indonesia - Tangerang, Banten (August 2026 – Sekarang)
+   - Memelihara dan memperbaiki lini produksi otomatis yang terdiri dari 10+ node Arduino via jaringan industri UDP/Modbus di 3 kompartemen manufaktur.
+   - Mendiagnosis dan menyelesaikan masalah hardware, software, dan firmware pada aktuator robotik, sistem konveyor, dan mesin pemrosesan.
+   - Membangun sistem AI automation menggunakan n8n untuk pembuatan work order otomatis melalui WhatsApp ke spreadsheet, digunakan oleh 8 departemen di perusahaan.
+
+2. R&D Engineer | PT Sinko Prima Alloy - Surabaya, Jawa Timur (Jan 2024 – Juli 2026)
+   - Melakukan reverse engineering pada 10+ alat medis (Bluetooth, Wi-Fi, LAN, USB) termasuk patient monitor, blood pressure monitor, pulse oximeter, dll untuk integrasi ke sistem IoT Gateway.
+   - Mengembangkan dan memelihara firmware IoT Gateway untuk memproses data alat medis multi-protokol secara real-time.
+   - Memberikan dukungan teknis lintas tim, application support, troubleshooting produk, dan solusi firmware mikrokontroler.
+
+=== PENDIDIKAN & SERTIFIKASI ===
+- Universitas Dinamika — S1 Teknik Komputer (Sep 2020 – Agu 2024), Cum Laude, IPK 3.58/4.00
+- Indobot Academy — IoT Engineer Camp (Feb 2023 – Jun 2023), Skor 100% IoT Skills and Implementation
+- Sertifikasi: HCIA IoT V3.0 Course (Huawei ICT Academy, Feb 2026) & IoT-Based Embedded System Design Certification (BNSP, Des 2025)
 
 === TECH STACK ===
 - Web: Next.js, React, TypeScript, JavaScript, Node.js, Golang, PostgreSQL, Supabase, Prisma, Neon, Tailwind CSS, Vite, Firebase
 - Mobile: Flutter, Dart, Kotlin, Android (Jetpack Compose, Room Database)
-- AI/ML: Python, TensorFlow, Keras, scikit-learn, pandas, Seaborn, Jupyter, Google Colab, FastAPI, OpenClaw, Vibe Coding, Ai Automation, N8N, 9router, Hermes
-- IoT: ESP32, ESP-IDF, Arduino, Blynk, MQTT, ThingSpeak, ThingsBoard, Wokwi, PlatformIO, Arduino IDE
+- AI/ML: Python, TensorFlow, Keras, scikit-learn, pandas, Seaborn, Jupyter, Google Colab, FastAPI, OpenClaw, Vibe Coding, Ai Automation, AI Agent, N8N, 9router, Hermes
+- IoT: ESP32, ESP-IDF, C/C++, Arduino, Blynk, MQTT, Modbus, UDP, ThingSpeak, ThingsBoard, Wokwi, PlatformIO, Arduino IDE
 
 === SELURUH PROYEK ===
 

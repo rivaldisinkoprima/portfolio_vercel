@@ -70,20 +70,20 @@ export default function AboutPage() {
               <div className="flex flex-wrap gap-4 text-sm text-muted-foreground mb-6">
                 <div className="flex items-center gap-2">
                   <MapPin className="w-4 h-4" />
-                  <span>Surabaya, Indonesia</span>
+                  <span>Tangerang, Indonesia</span>
                 </div>
                 <a href="mailto:rivaldiekaputr@gmail.com" className="flex items-center gap-2 hover:text-primary transition-colors">
                   <Mail className="w-4 h-4" />
                   <span>rivaldiekaputr@gmail.com</span>
                 </a>
-                <a href="https://wa.me/62895616181056" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-green-500 transition-colors">
+                <a href="https://wa.me/6289516181056" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-green-500 transition-colors">
                   <Phone className="w-4 h-4" />
-                  <span>+62 895 616 181056</span>
+                  <span>+62 895 1618 1056</span>
                 </a>
               </div>
 
               <p className="text-foreground/80 leading-relaxed mb-6">
-                I am a <strong>Cum Laude Computer Engineering graduate</strong> from Universitas Dinamika, stepping into the industry as a <strong>Future Developer</strong>. I am an adaptive and communicative professional who is always eager to learn new technologies and embrace modern challenges. With strong teamwork skills and a focus on delivering results, I am driven to build scalable, innovative solutions that solve real-world problems. Committed to continuous growth, I aim to make a positive impact by leveraging cutting-edge technology to create efficient systems for the future.
+                I am a <strong>Cum Laude Computer Engineering graduate</strong> with nearly 3 years of hands-on experience in <strong>firmware development, IoT gateways, and industrial automation</strong>. Experienced in reverse engineering medical devices (Bluetooth, Wi-Fi, LAN, USB) into IoT gateway firmware and maintaining automated production lines of 10+ microcontroller nodes over UDP/Modbus networks, I build reliable embedded, connected, and AI-automated systems.
               </p>
 
               <div className="flex flex-wrap gap-2 mb-6">
@@ -111,7 +111,7 @@ export default function AboutPage() {
                   <Linkedin className="w-5 h-5" />
                 </a>
                 <a
-                  href="https://wa.me/62895616181056"
+                  href="https://wa.me/6289516181056"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-foreground transition-colors"
@@ -146,6 +146,7 @@ export default function AboutPage() {
                     <Badge variant="outline">OpenClaw</Badge>
                     <Badge variant="outline">Vibe Coding</Badge>
                     <Badge variant="outline">Ai Automation</Badge>
+                    <Badge variant="outline">AI Agent</Badge>
                     <Badge variant="outline">N8N</Badge>
                     <Badge variant="outline">9router</Badge>
                     <Badge variant="outline">Hermes</Badge>
@@ -161,8 +162,11 @@ export default function AboutPage() {
                   <div className="flex flex-wrap gap-2">
                     <Badge variant="outline">ESP32</Badge>
                     <Badge variant="outline">ESP-IDF</Badge>
+                    <Badge variant="outline">C/C++</Badge>
                     <Badge variant="outline">Blynk</Badge>
                     <Badge variant="outline">MQTT</Badge>
+                    <Badge variant="outline">Modbus</Badge>
+                    <Badge variant="outline">UDP</Badge>
                     <Badge variant="outline">Arduino Platform</Badge>
                     <Badge variant="outline">ThingSpeak</Badge>
                     <Badge variant="outline">ThingsBoard</Badge>
@@ -217,8 +221,17 @@ export default function AboutPage() {
               <CardContent className="p-6">
                 <div className="space-y-6">
                   <div>
+                    <h3 className="text-lg font-semibold">IoT Engineer</h3>
+                    <p className="text-primary text-sm">PT Pharos Indonesia (Tangerang) • August 2026 – Present</p>
+                    <ul className="text-muted-foreground mt-2 space-y-1 list-disc list-outside ml-4 text-sm">
+                      <li>Maintained and repaired automated production lines comprising 10+ Arduino nodes connected via UDP/Modbus industrial networks across 3 manufacturing compartments.</li>
+                      <li>Diagnosed and resolved on-site hardware, software, and firmware issues on robotic actuators, conveyor systems, and processing machines to sustain plant productivity.</li>
+                      <li>Built an AI automation system using n8n that creates automated work orders through WhatsApp and outputs data to spreadsheets, now used by 8 departments across the company.</li>
+                    </ul>
+                  </div>
+                  <div>
                     <h3 className="text-lg font-semibold">R&amp;D Engineer</h3>
-                    <p className="text-primary text-sm">PT Sinko Prima Alloy • 2024 – Present</p>
+                    <p className="text-primary text-sm">PT Sinko Prima Alloy (Surabaya) • Jan 2024 – Juli 2026</p>
                     <ul className="text-muted-foreground mt-2 space-y-1 list-disc list-outside ml-4 text-sm">
                       <li>Conducted reverse engineering on 10+ medical devices (Bluetooth, Wi-Fi, LAN, USB) for data integration into the IoT Gateway.</li>
                       <li>Developed IoT Gateway firmware to process various medical protocols in real-time.</li>

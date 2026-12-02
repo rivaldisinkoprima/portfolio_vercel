@@ -115,7 +115,7 @@ export default function ContactPage() {
 
             <FadeIn delay={0.7}>
               <a
-                href="https://wa.me/62895616181056"
+                href="https://wa.me/6289516181056"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-4 rounded-lg bg-card/50 border border-border hover:bg-muted hover:border-primary/30 transition-colors"
@@ -125,7 +125,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <p className="font-semibold">WhatsApp</p>
-                  <p className="text-sm text-muted-foreground">+62 895 616 181056</p>
+                  <p className="text-sm text-muted-foreground">+62 895 1618 1056</p>
                 </div>
               </a>
             </FadeIn>

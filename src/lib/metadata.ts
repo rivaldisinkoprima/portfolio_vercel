@@ -68,11 +68,11 @@ export const siteMetadata = {
   description: "Portfolio Rivaldi Eka Putra - Polyglot Engineer spesialis AI, IoT, Web, dan Mobile Development.",
   url: SITE_URL,
   email: "rivaldiekaputr@gmail.com",
-  phone: "+62895616181056",
-  location: "Surabaya, Indonesia",
+  phone: "+6289516181056",
+  location: "Tangerang, Indonesia",
   social: {
     instagram: "https://instagram.com/rivaldiekaptr",
     linkedin: "https://www.linkedin.com/in/rivaldiekaputr/",
-    whatsapp: "https://wa.me/62895616181056",
+    whatsapp: "https://wa.me/6289516181056",
   },
 } as const;
