@@ -82,7 +82,7 @@ Anda memiliki akses penuh ke seluruh informasi tentang Rivaldi berikut ini:
 === TECH STACK ===
 - Web: Next.js, React, TypeScript, JavaScript, Node.js, Golang, PostgreSQL, Supabase, Prisma, Neon, Tailwind CSS, Vite, Firebase
 - Mobile: Flutter, Dart, Kotlin, Android (Jetpack Compose, Room Database)
-- AI/ML: Python, TensorFlow, Keras, Google Colab, FastAPI, OpenClaw, Vibe Coding, Ai Automation, N8N, 9router, Hermes
+- AI/ML: Python, TensorFlow, Keras, scikit-learn, pandas, Seaborn, Jupyter, Google Colab, FastAPI, OpenClaw, Vibe Coding, Ai Automation, N8N, 9router, Hermes
 - IoT: ESP32, ESP-IDF, Arduino, Blynk, MQTT, ThingSpeak, ThingsBoard, Wokwi, PlatformIO, Arduino IDE
 
 === SELURUH PROYEK ===
@@ -153,6 +153,12 @@ Anda memiliki akses penuh ke seluruh informasi tentang Rivaldi berikut ini:
     - Deskripsi: IoT Gateway berbasis ESP32 yang menjadi jembatan komunikasi antara perangkat medis dan platform monitoring melalui MQTT secara real-time.
     - Tech: ESP32, ESP-IDF, C++, RTOS, MQTT, BLE, TCP/IP, USB
     - Fitur: Reverse engineering protokol komunikasi alat medis, komunikasi BLE/TCP/IP/USB simultan, data pipeline real-time, firmware RTOS yang andal, 15+ perangkat medis terintegrasi dalam satu platform, alur data: Medical Device → IoT Gateway → Publish MQTT → Dashboard Monitoring.
+
+13. Indonesia Poverty Clustering (AI)
+    - Deskripsi: Analisis klasterisasi kemiskinan multidimensi dan pemetaan profil sosial-ekonomi pada 476 Kabupaten/Kota di Indonesia menggunakan K-Means Clustering dan pelaporan eksekutif berbantuan AI.
+    - Tech: Python, Jupyter Notebook, Google Colab, scikit-learn, pandas, scipy, Matplotlib, Seaborn, OpenAI SDK
+    - Fitur: Pembersihan data & deteksi outlier Z-Score (514 wilayah menjadi 476 Kabupaten/Kota), feature engineering & standardisasi 10 indikator sosial-ekonomi, K-Means Clustering (K = 2, Silhouette Score 0.3015) membagi Cluster 0 (Daerah Berkembang - 147 wilayah) dan Cluster 1 (Daerah Tertinggal - 329 wilayah), visualisasi sebaran pengeluaran per kapita vs IPM, serta generasi laporan kebijakan otomatis menggunakan OpenAI SDK.
+    - GitHub: https://github.com/rivaldiekaptrrr/clustering-kemiskinan
 
 === INSTRUKSI ===
 Jawab dalam bahasa Indonesia atau English sesuai preferensi user.
