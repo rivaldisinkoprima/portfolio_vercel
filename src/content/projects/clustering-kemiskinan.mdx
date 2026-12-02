@@ -1,0 +1,36 @@
+---
+title: "Indonesia Poverty Clustering"
+description: "Multidimensional poverty clustering and socio-economic profiling across 476 Indonesian regencies and cities using K-Means Clustering and AI-assisted executive reporting."
+category: ["AI"]
+tags: ["Python", "scikit-learn", "Pandas", "Seaborn", "Jupyter", "OpenAI"]
+date: "2026-01-05"
+image: "/project/clustering-kemiskinan/clustering.png"
+featured: false
+githubUrl: "https://github.com/rivaldiekaptrrr/clustering-kemiskinan"
+---
+
+An end-to-end data science notebook for analysts, researchers, and policymakers to uncover multidimensional poverty patterns across Indonesian regencies and cities (*Kabupaten/Kota*) beyond single-metric poverty rates (`P0`).
+
+![Indonesia Poverty Clustering Result](/project/clustering-kemiskinan/clustering.png)
+
+## Overview
+
+Measuring regional poverty solely through a single headcount indicator (`P0`) often overlooks structural disparities in education, health, sanitation, and economic output. **Indonesia Poverty Clustering** applies a 10-stage analytical pipeline across 10 socio-economic indicators—refining 514 raw regional records down to 476 clean *Kabupaten/Kota*—and groups them using K-Means Clustering (`K = 2`) into **Cluster 0 (Developed / Low Poverty — 147 regions)** and **Cluster 1 (Lagging / High Poverty — 329 regions)**.
+
+## Tech Stack
+
+- **Language:** Python 3.x
+- **Environment:** Jupyter Notebook / Google Colab
+- **Machine Learning:** scikit-learn (`KMeans`, `StandardScaler`, `silhouette_score`)
+- **Data Processing:** pandas, scipy
+- **Visualization:** Matplotlib, Seaborn
+- **AI Reporting:** OpenAI SDK (automated executive report generation)
+
+## Key Features
+
+- **Automated Data Cleaning & Outlier Handling:** Parses Indonesian comma-decimal numeric strings, removes empty rows, and filters extreme outliers using Z-Score thresholding (`|z| < 3`).
+- **Feature Engineering & Standardization:** Derives `Rasio_Pengangguran_AngkatanKerja` and `Kategori_IPM`, then standardizes 10 socio-economic indicators with `StandardScaler` (`mean = 0`, `std = 1`).
+- **K-Means Clustering & Validation:** Achieves a Silhouette Score of `0.3015`, validated against official `Klasifikasi Kemiskinan` labels via crosstab analysis—uncovering near-poor / "hidden poverty" patterns in regions with low `P0` but lagging socio-economic profiles.
+- **Publication-Ready Visualization:** Plots Adjusted Per Capita Expenditure against the Human Development Index (IPM) colored by cluster assignment.
+- **AI-Assisted Executive Reporting:** Sends aggregated summary statistics, Pearson correlation matrices, crosstab validation, and cluster profiles to an OpenAI-compatible LLM endpoint to generate a structured policy report.
+
